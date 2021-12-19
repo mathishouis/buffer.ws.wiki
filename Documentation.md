@@ -6,6 +6,8 @@
 
 ---
 
+#### BufferWS
+
 ```ts
 
 new BufferWS(buffer)
@@ -20,6 +22,7 @@ Constructs a new BufferWS.
 
 ---
 
+#### BufferWS#readByte
 
 ```ts
 
@@ -35,6 +38,7 @@ Reads a byte.
 
 ---
 
+#### BufferWS#readBool
 
 ```ts
 
@@ -50,6 +54,7 @@ Reads a boolean.
 
 ---
 
+#### BufferWS#readShort
 
 ```ts
 
@@ -65,6 +70,7 @@ Reads a short.
 
 ---
 
+#### BufferWS#readInt
 
 ```ts
 
@@ -80,6 +86,7 @@ Reads an integer.
 
 ---
 
+#### BufferWS#readDouble
 
 ```ts
 
@@ -95,6 +102,7 @@ Reads a double.
 
 ---
 
+#### BufferWS#readString
 
 ```ts
 
@@ -114,6 +122,8 @@ Reads a string.
 
 ---
 
+#### BufferWS#writeByte
+
 ```ts
 
 BufferWS.writeByte(value)
@@ -128,6 +138,8 @@ BufferWS.writeByte(value)
 Writes a byte.
 
 ---
+
+#### BufferWS#writeBool
 
 ```ts
 
@@ -144,6 +156,8 @@ Writes a boolean.
 
 ---
 
+#### BufferWS#writeShort
+
 ```ts
 
 BufferWS.writeShort(value)
@@ -158,6 +172,8 @@ BufferWS.writeShort(value)
 Writes a short.
 
 ---
+
+#### BufferWS#writeInt
 
 ```ts
 
@@ -174,6 +190,8 @@ Writes an integer.
 
 ---
 
+#### BufferWS#writeDouble
+
 ```ts
 
 BufferWS.writeDouble(value)
@@ -188,6 +206,8 @@ BufferWS.writeDouble(value)
 Writes a double.
 
 ---
+
+#### BufferWS#writeString
 
 ```ts
 
