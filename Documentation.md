@@ -258,3 +258,19 @@ BufferWS.getBuffer()
 
 Return the buffer.
 
+---
+
+#### BufferWS#flip
+
+```ts
+
+BufferWS.flip()
+
+```
+
+| Parameter       | Type            | Description
+|-----------------|-----------------|---------------
+| **@returns**    | *BufferWS*      | this
+
+Make the buffer ready for a new sequence of write or relative read operations.
+
