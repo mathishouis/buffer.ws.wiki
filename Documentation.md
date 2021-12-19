@@ -222,5 +222,39 @@ BufferWS.writeString(value)
 
 Writes a string.
 
+---
 
+### Other
+
+---
+
+#### BufferWS#getByteArray
+
+```ts
+
+BufferWS.getByteArray()
+
+```
+
+| Parameter       | Type            | Description
+|-----------------|-----------------|---------------
+| **@returns**    | *Uint8Array*    |
+
+Return the bytearray of the BufferWS.
+
+---
+
+#### BufferWS#getBuffer
+
+```ts
+
+BufferWS.getBuffer()
+
+```
+
+| Parameter       | Type            | Description
+|-----------------|-----------------|---------------
+| **@returns**    | *Buffer*    |
+
+Return the buffer.
 
