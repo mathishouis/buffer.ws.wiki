@@ -8,7 +8,7 @@
 
 #### BufferWS
 
-```ts
+```js
 
 new BufferWS(buffer)
 
@@ -24,7 +24,7 @@ Constructs a new BufferWS.
 
 #### BufferWS#readByte
 
-```ts
+```js
 
 BufferWS.readByte()
 
@@ -32,7 +32,7 @@ BufferWS.readByte()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *number*        | 
+| **@return**    | *number*        | 
 
 Reads a byte.
 
@@ -40,7 +40,7 @@ Reads a byte.
 
 #### BufferWS#readBool
 
-```ts
+```js
 
 BufferWS.readBool()
 
@@ -48,7 +48,7 @@ BufferWS.readBool()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *boolean*       | 
+| **@return**    | *boolean*       | 
 
 Reads a boolean.
 
@@ -56,7 +56,7 @@ Reads a boolean.
 
 #### BufferWS#readShort
 
-```ts
+```js
 
 BufferWS.readShort()
 
@@ -64,7 +64,7 @@ BufferWS.readShort()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *number*        | 
+| **@return**    | *number*        | 
 
 Reads a short.
 
@@ -72,7 +72,7 @@ Reads a short.
 
 #### BufferWS#readInt
 
-```ts
+```js
 
 BufferWS.readInt()
 
@@ -80,7 +80,7 @@ BufferWS.readInt()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *number*        | 
+| **@return**    | *number*        | 
 
 Reads an integer.
 
@@ -88,7 +88,7 @@ Reads an integer.
 
 #### BufferWS#readDouble
 
-```ts
+```js
 
 BufferWS.readDouble()
 
@@ -96,7 +96,7 @@ BufferWS.readDouble()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *number*        | 
+| **@return**    | *number*        | 
 
 Reads a double.
 
@@ -104,7 +104,7 @@ Reads a double.
 
 #### BufferWS#readString
 
-```ts
+```js
 
 BufferWS.readString()
 
@@ -112,7 +112,7 @@ BufferWS.readString()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *string*        | 
+| **@return**    | *string*        | 
 
 Reads a string.
 
@@ -124,7 +124,7 @@ Reads a string.
 
 #### BufferWS#writeByte
 
-```ts
+```js
 
 BufferWS.writeByte(value)
 
@@ -133,7 +133,7 @@ BufferWS.writeByte(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *number*        |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes a byte.
 
@@ -141,7 +141,7 @@ Writes a byte.
 
 #### BufferWS#writeBool
 
-```ts
+```js
 
 BufferWS.writeBool(value)
 
@@ -150,7 +150,7 @@ BufferWS.writeBool(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *boolean*       |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes a boolean.
 
@@ -158,7 +158,7 @@ Writes a boolean.
 
 #### BufferWS#writeShort
 
-```ts
+```js
 
 BufferWS.writeShort(value)
 
@@ -167,7 +167,7 @@ BufferWS.writeShort(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *number*        |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes a short.
 
@@ -175,7 +175,7 @@ Writes a short.
 
 #### BufferWS#writeInt
 
-```ts
+```js
 
 BufferWS.writeInt(value)
 
@@ -184,7 +184,7 @@ BufferWS.writeInt(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *number*        |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes an integer.
 
@@ -192,7 +192,7 @@ Writes an integer.
 
 #### BufferWS#writeDouble
 
-```ts
+```js
 
 BufferWS.writeDouble(value)
 
@@ -201,7 +201,7 @@ BufferWS.writeDouble(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *number*        |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes a double.
 
@@ -209,7 +209,7 @@ Writes a double.
 
 #### BufferWS#writeString
 
-```ts
+```js
 
 BufferWS.writeString(value)
 
@@ -218,7 +218,7 @@ BufferWS.writeString(value)
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
 | value           | *string*        |
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Writes a string.
 
@@ -230,7 +230,7 @@ Writes a string.
 
 #### BufferWS#getByteArray
 
-```ts
+```js
 
 BufferWS.getByteArray()
 
@@ -238,7 +238,7 @@ BufferWS.getByteArray()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *Uint8Array*    |
+| **@return**    | *Uint8Array*    |
 
 Return the bytearray of the BufferWS.
 
@@ -246,7 +246,7 @@ Return the bytearray of the BufferWS.
 
 #### BufferWS#getBuffer
 
-```ts
+```js
 
 BufferWS.getBuffer()
 
@@ -254,7 +254,7 @@ BufferWS.getBuffer()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *Buffer*    |
+| **@return**    | *Buffer*        |
 
 Return the buffer.
 
@@ -262,7 +262,7 @@ Return the buffer.
 
 #### BufferWS#flip
 
-```ts
+```js
 
 BufferWS.flip()
 
@@ -270,7 +270,7 @@ BufferWS.flip()
 
 | Parameter       | Type            | Description
 |-----------------|-----------------|---------------
-| **@returns**    | *BufferWS*      | this
+| **@return**    | *BufferWS*      | this
 
 Make the buffer ready for a new sequence of write or relative read operations.
 
